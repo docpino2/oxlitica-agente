@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oxlitica</title>
+    <meta
+      name="description"
+      content="Oxlitica, agente autónomo de OxLER para gestión inteligente del riesgo, gestión poblacional y modelación analítica avanzada."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-a"></div>
+      <div class="ambient ambient-b"></div>
+      <div class="ambient ambient-c"></div>
+
+      <header class="topbar">
+        <a class="brand" href="#hero" aria-label="Oxlitica">
+          <img src="./assets/oxler-logo.png" alt="OxLER" class="brand-logo" />
+          <div class="brand-copy">
+            <strong>Oxlitica</strong>
+            <span>Risk Intelligence Workspace</span>
+          </div>
+        </a>
+
+        <div class="topbar-tags">
+          <span class="top-tag">Agente autónomo</span>
+          <span class="top-tag">Cohortes + Analítica + LLM</span>
+        </div>
+      </header>
+
+      <main>
+        <section id="hero" class="hero">
+          <div class="hero-copy">
+            <span class="hero-kicker">OxLER · Swarm Agentic Layer</span>
+            <h1>Oxlitica activa riesgo inteligente, gestión poblacional y analítica avanzada en Penta.</h1>
+            <p>
+              Un frente institucional para leer cohortes, priorizar intervención y activar
+              modelación analítica desde una experiencia más clara y ejecutable.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#workspace">Abrir workspace</a>
+              <a class="button button-secondary" href="#process">Ver proceso</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <div class="hero-panel-head">
+              <div>
+                <span class="section-kicker">Live posture</span>
+                <h2>Centro de control analítico</h2>
+              </div>
+              <span class="status-pill" id="hero-status-pill">Standby</span>
+            </div>
+
+            <div class="hero-metric-grid">
+              <article class="hero-metric-card">
+                <span>Dominio</span>
+                <strong>Riesgo en salud</strong>
+              </article>
+              <article class="hero-metric-card">
+                <span>Motor</span>
+                <strong>API + OpenRouter</strong>
+              </article>
+              <article class="hero-metric-card">
+                <span>Salida</span>
+                <strong>Salida ejecutable</strong>
+              </article>
+              <article class="hero-metric-card">
+                <span>Exportación</span>
+                <strong>Word / PDF / Excel</strong>
+              </article>
+            </div>
+
+            <div class="hero-signal">
+              <span class="signal-label">Enfoque actual</span>
+              <p>
+                Una experiencia más limpia, institucional y preparada para lectura, decisión y entrega.
+              </p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="signal-strip" id="signal-strip"></section>
+
+        <section id="process" class="section-block">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">Proceso</span>
+              <h2>De datos crudos a intervención priorizada.</h2>
+            </div>
+            <p>
+              Oxlitica organiza información clínica, operativa y financiera en un flujo continuo
+              para leer riesgo, activar analítica y producir entregables institucionales.
+            </p>
+          </div>
+
+          <div class="process-grid" id="process-grid"></div>
+        </section>
+
+        <section id="capabilities" class="section-block">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">Capacidades núcleo</span>
+              <h2>Un stack institucional que combina cohortes, interpretación y modelación.</h2>
+            </div>
+            <p>
+              El frente visual ya no solo describe el agente: lo presenta como una unidad de
+              trabajo lista para clientes institucionales y equipos internos de OxLER.
+            </p>
+          </div>
+
+          <div class="capability-grid" id="capability-grid"></div>
+        </section>
+
+        <section class="section-block ecosystem-block">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">Relación con el ecosistema</span>
+              <h2>Interoperabilidad nativa dentro del swarm agéntico de OxLER.</h2>
+            </div>
+            <p>
+              Oxlitica trabaja como capa de inteligencia de riesgo y modelación, conectándose con
+              OncoAgente Auditor y PegaXus para extender decisiones y evidencia.
+            </p>
+          </div>
+
+          <div class="ecosystem-grid" id="ecosystem-grid"></div>
+        </section>
+
+        <section id="workspace" class="section-block workspace-block">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">Workspace</span>
+              <h2>Interacción directa con el agente y salida lista para exportar.</h2>
+            </div>
+            <p>
+              Consulta el estado del backend, corre flujos de ejemplo y convierte cualquier
+              respuesta en un reporte exportable desde la propia interfaz.
+            </p>
+          </div>
+
+          <div class="workspace-shell">
+            <aside class="workspace-console">
+              <div class="panel-head">
+                <div>
+                  <span class="section-kicker">Control panel</span>
+                  <h3>Activación de Oxlitica</h3>
+                </div>
+                <span class="console-status" id="console-status">Sin verificar</span>
+              </div>
+
+              <label class="field-label" for="api-base">Base URL de la API</label>
+              <div class="api-input-row">
+                <input id="api-base" class="api-input" type="text" value="http://127.0.0.1:8000" />
+                <button class="button button-secondary mini-button" id="save-api-base" type="button">
+                  Usar
+                </button>
+              </div>
+
+              <div class="quick-actions">
+                <button class="button button-primary quick-button" id="check-health" type="button">
+                  Verificar API
+                </button>
+                <button class="button button-secondary quick-button" id="check-capabilities" type="button">
+                  Ver capacidades
+                </button>
+                <button class="button button-secondary quick-button" id="run-profile" type="button">
+                  Cohorte demo
+                </button>
+                <button class="button button-secondary quick-button" id="run-plan" type="button">
+                  Plan institucional
+                </button>
+              </div>
+
+              <div class="chat-composer">
+                <label class="field-label" for="llm-message">Pregunta para Oxlitica</label>
+                <textarea
+                  id="llm-message"
+                  class="chat-textarea"
+                  placeholder="Ejemplo: interpreta la cohorte oncológica y sugiere una estrategia priorizada para una EPS."
+                ></textarea>
+                <button class="button button-primary full-button" id="send-llm" type="button">
+                  Consultar a Oxlitica
+                </button>
+              </div>
+            </aside>
+
+            <section class="workspace-output">
+              <div class="panel-head output-head">
+                <div>
+                  <span class="section-kicker">Agent output</span>
+                  <h3>Reporte vivo</h3>
+                </div>
+
+                <div class="export-actions">
+                  <button class="button button-secondary export-button" id="export-word" type="button">
+                    Word
+                  </button>
+                  <button class="button button-secondary export-button" id="export-pdf" type="button">
+                    PDF
+                  </button>
+                  <button class="button button-secondary export-button" id="export-excel" type="button">
+                    Excel
+                  </button>
+                </div>
+              </div>
+
+              <div class="output-summary" id="output-summary">
+                <article class="summary-card empty">
+                  <span class="summary-chip">Sin resultados</span>
+                  <h4>Conecta la API y ejecuta una acción</h4>
+                  <p>
+                    Aquí aparecerán la lectura estructurada, los hallazgos clave y la versión
+                    exportable del resultado.
+                  </p>
+                </article>
+              </div>
+
+              <div class="report-canvas" id="report-canvas">
+                <div class="report-block">
+                  <span class="report-kicker">Salida cruda</span>
+                  <pre id="api-output" class="api-output">Conecta la API local para empezar.</pre>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
